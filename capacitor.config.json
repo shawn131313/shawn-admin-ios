@@ -1,0 +1,15 @@
+{
+  "appId": "com.shawnhfish.admin",
+  "appName": "卡密后台",
+  "webDir": "www",
+  "server": {
+    "url": "https://shawnhfish.com/admin",
+    "cleartext": false,
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "always",
+    "backgroundColor": "#111827",
+    "limitsNavigationsToAppBoundDomains": false
+  }
+}
